@@ -1,0 +1,6 @@
+text = input("Sentences : ")
+words = text.split()
+letters = len(text.replace(" ",""))
+print("Words : ",len(words))
+print("Letters : ",letters)
+print("Longest : ",max(words,key=len))
